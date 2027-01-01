@@ -123,7 +123,7 @@
     "typescript-eslint": "^8.74.0"
   },
   "overrides": {
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "minimatch": "^11.0.9"
   },
   "engines": {
